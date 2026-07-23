@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sathindu Dhanushka De Zoysa</h1>
+<h1 align="center">Hi 👋, I'm sathindu</h1>
 <!-- <h3 align="center">Computer Science Undergrad @ SLIIT </h3> -->
 
 <!-- <p align="center">
@@ -12,8 +12,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p> -->
-
----
 
 ### About Me
 
