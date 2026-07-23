@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sathindu Dhanushka De Zoysa</h1>
 <h3 align="center">Computer Science Undergrad @ SLIIT </h3>
 
-<p align="center">
+<!-- <p align="center">
   <a href="mailto:sathindu.d.zoysa@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -11,7 +11,7 @@
   <a href="https://linkedin.com/in/sathindu-dhanushka-de-zoysa-686b43267" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
+</p> -->
 
 ---
 
