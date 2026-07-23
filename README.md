@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sathindu Dhanushka De Zoysa</h1>
-<h3 align="center">Computer Science Undergrad @ SLIIT </h3>
+<!-- <h3 align="center">Computer Science Undergrad @ SLIIT </h3> -->
 
 <!-- <p align="center">
   <a href="mailto:sathindu.d.zoysa@gmail.com">
