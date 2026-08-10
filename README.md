@@ -47,13 +47,11 @@ I enjoy tackling complex engineering challenges! From **fault-tolerant distribut
 
 ---
 
-### GitHub Stats
-
-<p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=sathindudezoysa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" /> -->
+<!-- <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sathindudezoysa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sathindudezoysa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+</p> -->
 <!-- 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathindudezoysa&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
